@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang='id'>
+<head>
+<meta charset='UTF-8' />
+<meta name='viewport' content='width=device-width, initial-scale=1.0' />
+<title>YOGI ARROFIQ - Portofolio</title>
+<meta name='description' content='Portofolio Yogi Arrofiq - Web & App Learner.' />
+<link rel='preconnect' href='https://fonts.googleapis.com' />
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin />
+<link href='https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap' rel='stylesheet' />
+<script>(function(){try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<link rel='stylesheet' href='style.css' />
+</head>
+<body>
+
+<div class='scroll-progress' id='scrollProgress'></div>
+
+<div class='bg-anim' aria-hidden='true'>
+  <span class='bg-aurora'></span>
+  <span class='bg-blob bg-blob--1'></span>
+  <span class='bg-blob bg-blob--2'></span>
+  <span class='bg-blob bg-blob--3'></span>
+  <span class='bg-blob bg-blob--4'></span>
+  <span class='bg-blob bg-blob--5'></span>
+  <span class='bg-ring bg-ring--1'></span>
+  <span class='bg-ring bg-ring--2'></span>
+  <span class='bg-grid'></span>
+  <span class='bg-particles'></span>
+  <span class='bg-streaks'></span>
+</div>
+
+<div id='preloader' class='preloader'>
+  <div class='preloader__glow'></div>
+  <div class='preloader__content'>
+    <p class='preloader__name'>YOGI ARROFIQ</p>
+    <p class='preloader__percent'><span id='preloaderPercent'>0</span><span>%</span></p>
+    <div class='preloader__bar'><div id='preloaderBar' class='preloader__bar-fill'></div></div>
+    <p class='preloader__hint'>Menyiapkan portofolio...</p>
+  </div>
+</div>
+
+<audio id='meuArmorAudio' src='MEU ARMOR.mp3' autoplay loop preload='auto'></audio>
+
+<header class='navbar'>
+  <div class='container navbar__inner'>
+    <a href='#home' class='navbar__logo'>Portofolio<span class='dot'>.</span></a>
+
+    <nav class='navbar__nav' id='navbarNav' aria-label='Navigasi utama'>
+      <a href='#home' class='navbar__link active'>Home</a>
+      <a href='#about' class='navbar__link'>About</a>
+      <a href='#skills' class='navbar__link'>Skills</a>
+      <a href='#project' class='navbar__link'>Project</a>
+      <a href='#certifications' class='navbar__link'>Certifications</a>
+      <a href='#contact' class='navbar__link'>Contact</a>
+    </nav>
+
+    <div class='navbar__actions'>
+      <button id='themeToggle' class='icon-btn theme-toggle' type='button' aria-label='Ganti tema terang atau gelap'>
+        <svg class='icon-sun' viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'>
+          <circle cx='12' cy='12' r='4'></circle>
+          <path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path>
+        </svg>
+        <svg class='icon-moon' viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>
+          <path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path>
+        </svg>
+      </button>
+
+      <button id='audioToggle' class='icon-btn audio-btn' type='button' aria-label='Kontrol suara latar' aria-pressed='false'>
+        <svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>
+          <path d='M4 9v6h4l5 4V5L8 9H4z' fill='currentColor' stroke='none'></path>
+          <path class='wave' d='M16 8.5a5 5 0 0 1 0 7'></path>
+          <path class='wave' d='M18.5 6a8.5 8.5 0 0 1 0 12'></path>
+          <path class='slash' d='M4 4l16 16'></path>
+        </svg>
+      </button>
+
+      <button id='menuToggle' class='navbar__menu' type='button' aria-label='Buka menu' aria-expanded='false'>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id='home' class='hero container'>
+  <div class='hero__text reveal'>
+    <div class='badge'><span class='badge__dot'></span>Open for collaboration</div>
+    <h1 class='hero__title hero__title--animated'>Hi, I am <span class='gradient-text'>YOGI ARROFIQ</span></h1>
+    <p class='hero__role'><span id='typedRole'></span><span class='type-cursor' aria-hidden='true'></span></p>
+    <p class='hero__desc'>
+      Saya sedang belajar membangun website dan aplikasi yang fungsional,
+      rapi, dan interaktif. Setiap baris kode saya tulis untuk melatih logika,
+      memperhatikan detail tampilan, serta menghadirkan pengalaman pengguna
+      yang nyaman di berbagai perangkat.
+    </p>
+    <div class='hero__actions'>
+      <a href='#project' class='btn btn--primary'>Explore My Projects</a>
+      <a href='#contact' class='btn btn--ghost'>Let us Talk</a>
+    </div>
+    <div class='hero__stats'>
+      <div><strong>20+</strong><span>Projects</span></div>
+      <div><strong>3+</strong><span>Years Learning</span></div>
+      <div><strong>9</strong><span>Tech Stack</span></div>
+    </div>
+  </div>
+
+  <div class='hero__card-wrap reveal'>
+    <div class='profile-card'>
+      <div class='profile-card__top'>
+        <span class='profile-card__status'></span>
+        <h2 class='profile-card__name'>YOGI ARROFIQ</h2>
+      </div>
+      <div class='profile-card__photo'>
+        <img src='assets/profile.jpeg' alt='Foto profil Yogi Arrofiq' loading='lazy' decoding='async' />
+        <div class='profile-card__shine'></div>
+      </div>
+      <div class='profile-card__bottom'>
+        <div class='profile-card__handle'>
+          <p>@yogi.arrofiq</p>
+          <span>Web &amp; App Learner</span>
+        </div>
+        <a href='#contact' class='btn btn--sm'>Contact Me</a>
+      </div>
+    </div>
+
+    <div class='chart-card' id='heroChart' aria-hidden='true'>
+      <div class='chart-card__head'>
+        <span class='chart-card__title'>Coding Activity</span>
+        <span class='chart-card__live'><span class='chart-card__live-dot'></span>live</span>
+      </div>
+      <div class='chart-card__bars'>
+        <div class='chart-bar' data-h='52'></div>
+        <div class='chart-bar' data-h='78'></div>
+        <div class='chart-bar' data-h='38'></div>
+        <div class='chart-bar' data-h='92'></div>
+        <div class='chart-bar' data-h='64'></div>
+        <div class='chart-bar' data-h='86'></div>
+        <div class='chart-bar' data-h='48'></div>
+        <div class='chart-bar' data-h='72'></div>
+        <div class='chart-bar' data-h='96'></div>
+        <div class='chart-bar' data-h='58'></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id='about' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>About <span class='gradient-text'>Me</span></h2>
+    <p class='section__subtitle'>Kenali lebih dekat siapa saya, apa yang saya pelajari, dan bagaimana saya bekerja.</p>
+  </div>
+
+  <div class='about-card reveal'>
+    <div class='about-card__left'>
+      <p class='about-card__text'>
+        Halo! Saya Yogi Arrofiq, seorang pelajar yang bersemangat menekuni
+        dunia pemrograman. Saya mulai dari HTML dan CSS, lalu terus berkembang
+        ke JavaScript, PHP, MySQL, Python, dan Java. Bagi saya, belajar coding
+        bukan hanya soal menulis sintaks, tetapi tentang membangun kebiasaan:
+        mencoba, gagal, memperbaiki, dan mengulanginya sampai berhasil.
+      </p>
+      <p class='about-card__text'>
+        Saya senang mengerjakan proyek web dan aplikasi nyata - mulai dari
+        website kampus, sistem data siswa, hingga aplikasi kasir sederhana.
+        Setiap proyek saya jadikan ajang latihan untuk menulis kode yang lebih
+        bersih, terstruktur, dan mudah dikembangkan.
+      </p>
+
+      <div class='about-info'>
+        <div><span>Nama</span><strong>Yogi Arrofiq</strong></div>
+        <div><span>Lokasi</span><strong>Yogyakarta, Indonesia</strong></div>
+        <div><span>Fokus</span><strong>Web &amp; App Development</strong></div>
+        <div><span>Status</span><strong>Pelajar / Freelance</strong></div>
+      </div>
+
+      <div class='about-card__stats'>
+        <div class='stat'><h3 class='stat__num' data-count='20' data-suffix='+'>0</h3><p class='stat__label'>Project Finished</p></div>
+        <div class='stat'><h3 class='stat__num' data-count='3' data-suffix='+'>0</h3><p class='stat__label'>Years Learning</p></div>
+        <div class='stat'><h3 class='stat__num' data-count='9' data-suffix=''>0</h3><p class='stat__label'>Tech Stack</p></div>
+      </div>
+
+      <p class='about-card__quote'>&ldquo;Working with code, creating with mind.&rdquo;</p>
+    </div>
+
+    <div class='about-card__right'>
+      <div class='lanyard-zone'>
+        <div class='lanyard' id='lanyard'>
+          <div class='lanyard__clip'></div>
+          <div class='lanyard__strap'></div>
+          <div class='id-card' id='idCard'>
+            <div class='id-card__hole'></div>
+            <div class='id-card__photo'>
+              <img src='assets/id-photo.jpeg' alt='Foto kecil Yogi Arrofiq' loading='lazy' decoding='async' />
+            </div>
+            <p class='id-card__name'>YOGI ARROFIQ</p>
+            <p class='id-card__role'>Web &amp; Code</p>
+            <div class='id-card__barcode'></div>
+          </div>
+        </div>
+        <p class='lanyard__hint'>Tarik, geser, atau klik dua kali kartu ini</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id='skills' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>Tools &amp; <span class='gradient-text'>Technologies</span></h2>
+    <p class='section__subtitle'>My Professional Skills</p>
+  </div>
+
+  <div class='skills-grid'>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>HTML</div><div><h3 class='skill-card__name'>HTML</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:90%'></span></div><span class='skill-card__pct'>90%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>CSS</div><div><h3 class='skill-card__name'>CSS</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:85%'></span></div><span class='skill-card__pct'>85%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>JS</div><div><h3 class='skill-card__name'>JavaScript</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:78%'></span></div><span class='skill-card__pct'>78%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>PY</div><div><h3 class='skill-card__name'>Python</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:72%'></span></div><span class='skill-card__pct'>72%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>JV</div><div><h3 class='skill-card__name'>Java</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:68%'></span></div><span class='skill-card__pct'>68%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>SQL</div><div><h3 class='skill-card__name'>MySQL</h3><p class='skill-card__type'>Database</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:74%'></span></div><span class='skill-card__pct'>74%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>PHP</div><div><h3 class='skill-card__name'>PHP</h3><p class='skill-card__type'>Language</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:70%'></span></div><span class='skill-card__pct'>70%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>VS</div><div><h3 class='skill-card__name'>Visual Studio Code</h3><p class='skill-card__type'>Code Editor</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:88%'></span></div><span class='skill-card__pct'>88%</span></div>
+    <div class='skill-card reveal'><div class='skill-card__top'><div class='skill-card__icon'>GH</div><div><h3 class='skill-card__name'>GitHub</h3><p class='skill-card__type'>Version Control</p></div></div><div class='skill-card__bar'><span class='skill-card__fill' style='--w:82%'></span></div><span class='skill-card__pct'>82%</span></div>
+  </div>
+</section>
+
+<section id='services' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>What I <span class='gradient-text'>Do</span></h2>
+    <p class='section__subtitle'>Layanan sederhana yang bisa saya bantu selama proses belajar dan berkarya.</p>
+  </div>
+
+  <div class='services-grid'>
+    <div class='service-card reveal'>
+      <div class='service-card__icon'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 6 3 12l5 6M16 6l5 6-5 6'></path></svg></div>
+      <h3>Web Development</h3>
+      <p>Membangun halaman web statis maupun dinamis dengan struktur HTML, CSS, dan JavaScript yang rapi.</p>
+    </div>
+    <div class='service-card reveal'>
+      <div class='service-card__icon'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 19l7-7 3 3-7 7-3-3z'></path><path d='M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z'></path><path d='M2 2l7.6 7.6'></path></svg></div>
+      <h3>UI &amp; Layout</h3>
+      <p>Menyusun tampilan yang bersih, konsisten, responsif, dan nyaman digunakan di berbagai ukuran layar.</p>
+    </div>
+    <div class='service-card reveal'>
+      <div class='service-card__icon'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='12' cy='5' rx='9' ry='3'></ellipse><path d='M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5'></path><path d='M3 12c0 1.7 4 3 9 3s9-1.3 9-3'></path></svg></div>
+      <h3>Database</h3>
+      <p>Merancang tabel dan query MySQL sederhana untuk kebutuhan data aplikasi web dan sistem informasi.</p>
+    </div>
+    <div class='service-card reveal'>
+      <div class='service-card__icon'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14.7 6.3a4 4 0 0 0 5.3 5.3l-8.3 8.3a2.8 2.8 0 0 1-4-4l8.3-8.3z'></path><circle cx='6' cy='18' r='1'></circle></svg></div>
+      <h3>Maintenance</h3>
+      <p>Memperbaiki bug kecil, merapikan kode, dan menyesuaikan tampilan agar website tetap enak dipakai.</p>
+    </div>
+  </div>
+</section>
+
+<section id='project' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>Pro<span class='gradient-text'>ject</span></h2>
+    <p class='section__subtitle'>Dua proyek pilihan yang saya kerjakan selama belajar - membangun website yang rapi, responsif, dan interaktif dengan HTML, CSS, dan JavaScript.</p>
+  </div>
+
+  <div class='project-grid'>
+    <article class='project-card reveal'>
+      <div class='project-card__thumb'>
+        <img src='assets/project-1.png' alt='Tampilan Website Simpel Kampus' loading='lazy' decoding='async' />
+        <span class='project-card__badge'>Web</span>
+      </div>
+      <div class='project-card__info'>
+        <h3 class='project-card__title'>Website Simpel Kampus</h3>
+        <p class='project-card__desc'>Website kampus sederhana yang menampilkan beranda, informasi program studi, dan profil singkat kampus.</p>
+        <div class='tags'><span class='tag'>HTML</span><span class='tag'>CSS</span><span class='tag'>JavaScript</span></div>
+      </div>
+    </article>
+
+    <article class='project-card reveal'>
+      <div class='project-card__thumb'>
+        <img src='assets/project-2.png' alt='Tampilan Web Portofolio' loading='lazy' decoding='async' />
+        <span class='project-card__badge'>Portfolio</span>
+      </div>
+      <div class='project-card__info'>
+        <h3 class='project-card__title'>Web Portofolio</h3>
+        <p class='project-card__desc'>Halaman portofolio pribadi dengan animasi ringan, interaksi modern, dan tema yang bisa diganti.</p>
+        <div class='tags'><span class='tag'>HTML</span><span class='tag'>CSS</span><span class='tag'>JavaScript</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id='certifications' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>Certi<span class='gradient-text'>fications</span></h2>
+    <p class='section__subtitle'>Klik salah satu sertifikat untuk melihat gambarnya lebih besar.</p>
+  </div>
+
+  <div class='cert-grid'>
+    <article class='cert-card reveal' data-title='Webinar: From Zero IT Knowledge to a Cybersecurity Career in Germany' data-meta='Sertifikasi 2026' data-img='assets/cert-1.jpeg'>
+      <div class='cert-card__img'>
+        <img src='assets/cert-1.jpeg' alt='Webinar: From Zero IT Knowledge to a Cybersecurity Career in Germany' loading='lazy' decoding='async' />
+        <span class='cert-card__zoom'>Perbesar</span>
+      </div>
+      <div class='cert-card__info'><h3>Webinar: From Zero IT Knowledge to a Cybersecurity Career in Germany</h3><p>Sertifikasi 2026</p></div>
+    </article>
+
+    <article class='cert-card reveal' data-title='BUILDING AN AI-POWERED PENTESTING ASSISTANT WITH ARTEX' data-meta='Sertifikasi 2026' data-img='assets/cert-2.jpeg'>
+      <div class='cert-card__img'>
+        <img src='assets/cert-2.jpeg' alt='BUILDING AN AI-POWERED PENTESTING ASSISTANT WITH ARTEX' loading='lazy' decoding='async' />
+        <span class='cert-card__zoom'>Perbesar</span>
+      </div>
+      <div class='cert-card__info'><h3>BUILDING AN AI-POWERED PENTESTING ASSISTANT WITH ARTEX</h3><p>Sertifikasi 2026</p></div>
+    </article>
+
+    <article class='cert-card reveal' data-title='Webinar: Hacking in Silence – Unveiling SQL Injection' data-meta='Sertifikasi 2026' data-img='assets/cert-3.jpeg'>
+      <div class='cert-card__img'>
+        <img src='assets/cert-3.jpeg' alt='Webinar: Hacking in Silence – Unveiling SQL Injection' loading='lazy' decoding='async' />
+        <span class='cert-card__zoom'>Perbesar</span>
+      </div>
+      <div class='cert-card__info'><h3>Webinar: Hacking in Silence – Unveiling SQL Injection</h3><p>Sertifikasi 2026</p></div>
+    </article>
+  </div>
+</section>
+
+<section id='experience' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>My <span class='gradient-text'>Journey</span></h2>
+    <p class='section__subtitle'>Perjalanan belajar dan pengalaman yang membentuk cara saya bekerja.</p>
+  </div>
+
+  <div class='timeline'>
+    <div class='timeline__item reveal'>
+      <span class='timeline__dot'></span>
+      <div class='timeline__card'>
+        <span class='timeline__year'>2026 - Sekarang</span>
+        <h3>Freelance Web Projects</h3>
+        <p>Mengerjakan website sederhana untuk kebutuhan personal dan tugas kampus, sambil terus memperbaiki kualitas kode.</p>
+      </div>
+    </div>
+    <div class='timeline__item reveal'>
+      <span class='timeline__dot'></span>
+      <div class='timeline__card'>
+        <span class='timeline__year'>2026</span>
+        <h3>Front-End Learning</h3>
+        <p>Mendalami JavaScript, animasi CSS, dan layout responsif untuk membuat tampilan yang lebih hidup.</p>
+      </div>
+    </div>
+    <div class='timeline__item reveal'>
+      <span class='timeline__dot'></span>
+      <div class='timeline__card'>
+        <span class='timeline__year'>2025</span>
+        <h3>Mulai Pemrograman</h3>
+        <p>Belajar dasar HTML, CSS, dan logika pemrograman melalui latihan kecil dan proyek sekolah.</p>
+      </div>
+    </div>
+    <div class='timeline__item reveal'>
+      <span class='timeline__dot'></span>
+      <div class='timeline__card'>
+        <span class='timeline__year'>2025</span>
+        <h3>Eksplorasi Desain</h3>
+        <p>Mengenal dasar desain antarmuka, tipografi, dan komposisi warna yang nyaman dilihat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id='contact' class='container section'>
+  <div class='section__head reveal'>
+    <h2 class='section__title'>Contact &amp; <span class='gradient-text'>Chat</span></h2>
+    <p class='section__subtitle'>Get in touch with me or chat in real-time</p>
+  </div>
+
+  <div class='contact-info reveal'>
+    <div class='info-card'>
+      <span class='info-card__icon'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 6h16v12H4z'></path><path d='M4 7l8 6 8-6'></path></svg></span>
+      <div><p>Email</p><a href='mailto:yogi.arrofiq25@students.utdi.ac.id'>yogi.arrofiq25@students.utdi.ac.id</a></div>
+    </div>
+    <div class='info-card'>
+      <span class='info-card__icon'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z'></path><circle cx='12' cy='10' r='2.5'></circle></svg></span>
+      <div><p>Lokasi</p><strong>Yogyakarta, Indonesia</strong></div>
+    </div>
+    <div class='info-card'>
+      <span class='info-card__icon'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5'></path><path d='M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5'></path></svg></span>
+      <div><p>Sosial</p><a href='https://github.com/doyok1945' target='_blank' rel='noopener'>GitHub / Instagram</a></div>
+    </div>
+  </div>
+
+  <div class='contact-grid'>
+    <div class='chat-card reveal'>
+      <div class='chat-card__header'>
+        <div class='chat-card__avatar'>YA</div>
+        <div>
+          <h3 class='chat-card__title'>Chat Room</h3>
+          <p class='chat-card__status'><span></span>Online sekarang</p>
+        </div>
+      </div>
+
+      <div class='chat-card__messages' id='chatMessages'>
+        <div class='bubble bubble--left'>Halo! Selamat datang di portofolio Yogi Arrofiq.</div>
+        <div class='bubble bubble--left'>Silakan tulis pesan atau pertanyaanmu di kolom bawah ya.</div>
+        <div class='bubble bubble--right'>Halo Yogi, senang bisa mampir ke sini!</div>
+        <div class='bubble bubble--left'>Terima kasih! Ini simulasi chat lokal - pesanmu tidak dikirim ke server.</div>
+      </div>
+
+      <form class='chat-card__form' id='chatForm'>
+        <input type='text' id='chatInput' class='chat-card__input' placeholder='Tulis pesan...' autocomplete='off' />
+        <button type='submit' class='btn btn--primary btn--sm'>Kirim</button>
+      </form>
+
+      <p class='chat-card__note'>Chat ini berjalan lokal di halaman (tanpa server).</p>
+    </div>
+
+    <div class='contact-card reveal'>
+      <h3 class='contact-card__title'>Kirim Pesan</h3>
+      <p class='contact-card__sub'>Isi form di bawah, saya akan berusaha membalas secepatnya.</p>
+
+      <form id='contactForm' class='contact-form' novalidate>
+        <div class='field'>
+          <label for='fullName'>Full Name</label>
+          <input type='text' id='fullName' name='fullName' placeholder='Nama lengkap kamu' required />
+        </div>
+        <div class='field'>
+          <label for='email'>Email</label>
+          <input type='email' id='email' name='email' placeholder='nama@email.com' required />
+        </div>
+        <div class='field'>
+          <label for='message'>Message</label>
+          <textarea id='message' name='message' rows='4' placeholder='Tulis pesanmu...' required></textarea>
+        </div>
+        <button type='submit' class='btn btn--primary btn--block'>Send</button>
+        <p class='form-note' id='contactNote'></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class='footer'>
+  <div class='container footer__inner'>
+    <div class='footer__brand'>
+      <p class='footer__name'>YOGI ARROFIQ</p>
+      <p class='footer__copy'>&copy; <span id='year'></span> Portofolio. All rights reserved.</p>
+      <nav class='footer__nav' aria-label='Navigasi footer'>
+        <a href='#home'>Home</a>
+        <a href='#about'>About</a>
+        <a href='#certifications'>Certifications</a>
+        <a href='#contact'>Contact</a>
+      </nav>
+    </div>
+
+    <div class='footer__socials'>
+      <a href='https://github.com/doyok1945' target='_blank' rel='noopener' aria-label='GitHub'>
+        <svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor'><path d='M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58A12 12 0 0 0 12 .5z'/></svg>
+      </a>
+      <a href='https://www.instagram.com/yogsau_' target='_blank' rel='noopener' aria-label='Instagram'>
+        <svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor'><path d='M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.96.24 2.65.51.72.28 1.28.66 1.85 1.23.57.57.95 1.13 1.23 1.85.27.69.46 1.48.51 2.65C23.16 9.76 23.2 10.15 23.2 12s-.04 2.24-.07 3.49c-.05 1.17-.24 1.96-.51 2.65a5.1 5.1 0 0 1-1.23 1.85 5.1 5.1 0 0 1-1.85 1.23c-.69.27-1.48.46-2.65.51-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.96-.24-2.65-.51a5.1 5.1 0 0 1-1.85-1.23 5.1 5.1 0 0 1-1.23-1.85c-.27-.69-.46-1.48-.51-2.65C.84 14.24.8 13.85.8 12s.04-2.24.07-3.49c.05-1.17.24-1.96.51-2.65.28-.72.66-1.28 1.23-1.85A5.1 5.1 0 0 1 4.46 2.78c.69-.27 1.48-.46 2.65-.51C8.36 2.2 8.8 2.2 12 2.2zm0 3.06A6.74 6.74 0 1 0 18.74 12 6.74 6.74 0 0 0 12 5.26zm0 11.12A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.58-1.57 1.58 1.58 0 0 1 1.58 1.57z'/></svg>
+      </a>
+      <a href='mailto:yogi.arrofiq25@students.utdi.ac.id' aria-label='Email'>
+        <svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor'><path d='M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.2.3 7.8 5.6 7.8-5.6H4.2zM20 7.9l-7.4 5.3a1 1 0 0 1-1.2 0L4 7.9v10.6A.5.5 0 0 0 4.5 19h15a.5.5 0 0 0 .5-.5V7.9z'/></svg>
+      </a>
+    </div>
+
+    <div class='footer__actions'>
+      <button id='scrollTop' class='icon-btn' type='button' aria-label='Kembali ke atas'>&#8593;</button>
+    </div>
+  </div>
+</footer>
+
+<div class='cert-modal' id='certModal' aria-hidden='true'>
+  <div class='cert-modal__backdrop' data-close></div>
+  <div class='cert-modal__dialog' role='dialog' aria-modal='true' aria-labelledby='certModalTitle'>
+    <button class='cert-modal__close' type='button' data-close aria-label='Tutup'>&times;</button>
+    <div class='cert-modal__media'><img id='certModalImg' src='assets/cert-1.jpeg' alt='Sertifikat diperbesar' /></div>
+    <div class='cert-modal__caption'>
+      <h3 id='certModalTitle'></h3>
+      <p id='certModalMeta'></p>
+    </div>
+  </div>
+</div>
+
+<script src='script.js'></script>
+</body>
+</html>
